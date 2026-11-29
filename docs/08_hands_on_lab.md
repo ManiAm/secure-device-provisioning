@@ -26,7 +26,7 @@ The lab has two sides: the **device** (the network switch being provisioned) and
 
 > **What about DHCP and OVGS?** In this lab, we skip DHCP and OVGS. The BootZ client emulator takes the server address directly from a config file (no DHCP discovery needed). The ownership vouchers and IDevID certificates are pre-generated in the config file (simulating what OVGS would provide in production). This lets us focus on the core protocols.
 
-> **HSM setup:** In production, the Owner CA's private keys should be stored in a **hardware HSM** (e.g., YubiHSM, Thales Luna, AWS CloudHSM) — tamper-resistant hardware that prevents key extraction. For a hands-on introduction to HSM concepts using **SoftHSM2** (a software HSM emulator), see the [HSM hands-on guide](https://github.com/ManiAm/HSM/blob/master/docs/03_hsm_hands_on.md). For this lab, we use `openssl` to generate CA keys directly on disk — the simplest option for learning the protocol flow.
+> **HSM setup:** In production, the Owner CA's private keys should be stored in a **hardware HSM** (e.g., YubiHSM, Thales Luna, AWS CloudHSM) — tamper-resistant hardware that prevents key extraction. For a hands-on introduction to HSM concepts using **SoftHSM2** (a software HSM emulator), see the [HSM hands-on guide](https://github.com/ManiAm/HSM/blob/master/docs/04_hsm_hands_on.md). For this lab, we use `openssl` to generate CA keys directly on disk — the simplest option for learning the protocol flow.
 
 
 ## Prerequisites
@@ -474,7 +474,7 @@ The complete lab flow, mapped to the [secure turn-up lifecycle](01_overview.md#t
 - [OpenConfig device emulator](https://github.com/openconfig/attestz/tree/main/device/emulator) — device-side gRPC server emulator
 - [swtpm](https://github.com/stefanberger/swtpm) — software TPM 2.0 emulator
 - [tpm2-tools](https://github.com/tpm2-software/tpm2-tools) — command-line TPM tools
-- [HSM hands-on guide](https://github.com/ManiAm/HSM/blob/master/docs/03_hsm_hands_on.md) — setting up SoftHSM2 for a production-grade Owner CA
+- [HSM hands-on guide](https://github.com/ManiAm/HSM/blob/master/docs/04_hsm_hands_on.md) — setting up SoftHSM2 for a production-grade Owner CA
 
 ---
 
