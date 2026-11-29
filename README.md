@@ -19,6 +19,12 @@ How network operators securely turn up network devices at scale — from factory
 | 6 | [CertZ](docs/06_certz.md) | Certificate management — rotating production mTLS certificates, trust bundles, and CRLs on attested devices |
 | 7 | [Vendor Support](docs/07_vendor_support.md) | Which network operating systems support the secure turn-up stack — Nokia SR Linux, Cisco IOS XR, Arista EOS, Juniper Junos, and SONiC |
 
+## Hands-On
+
+| # | Document | Description |
+|---|----------|-------------|
+| 8 | [Hands-On Lab](docs/08_hands_on_lab.md) | End-to-end lab using OpenConfig emulators and a software TPM — BootZ, EnrollZ, and AttestZ without physical hardware |
+
 ## Related Projects
 
 This project ties together concepts from several foundational topics:

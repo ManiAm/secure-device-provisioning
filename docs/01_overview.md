@@ -99,7 +99,7 @@ The TPM carries three cryptographic keys, created by two different manufacturers
 
 The TPM manufacturer and the device vendor are different companies. The TPM manufacturer produces the security chip. The device vendor purchases that chip, solders it onto the device's motherboard, and provisions additional identity keys during device manufacturing.
 
-#### Endorsement Key (EK)
+#### 1. Endorsement Key (EK)
 
 The EK is the TPM's **birth certificate**. It is created when the TPM chip is manufactured — before the chip is even installed in a network device. The TPM manufacturer signs an **EK certificate** that says: *"This is a genuine TPM chip that we manufactured."*
 
@@ -113,7 +113,7 @@ The EK is the TPM's **birth certificate**. It is created when the TPM chip is ma
 
 The EK is the foundation of the trust chain. If you cannot prove the TPM is genuine, none of the keys built on top of it can be trusted. The operator retrieves the EK from the vendor via [OVGS](02_ovgs.md) before the device is even powered on.
 
-#### Device Identity (DevID)
+#### 2. Device Identity (DevID)
 
 The DevID is the device's **network identity key** — the key pair the device uses to prove its identity over the network. Its associated certificate is what the device presents when establishing secure TLS connections. The DevID is defined by the [IEEE 802.1AR](https://1.ieee802.org/security/802-1ar/) standard (*Secure Device Identity*), which specifies how network devices should carry cryptographically verifiable identities.
 
@@ -128,7 +128,7 @@ The DevID is the device's **network identity key** — the key pair the device u
 
 The DevID certificate includes the device's serial number in its subject field, binding the cryptographic identity to a specific physical device. This is what the [BootZ](03_bootz.md) server uses to verify that the connecting device is the genuine device the operator purchased.
 
-#### Attestation Key (AK)
+#### 3. Attestation Key (AK)
 
 The AK is a **restricted signing key** — it can only sign data that was generated inside the TPM itself. This restriction is enforced by the TPM hardware, meaning the AK cannot be tricked into signing arbitrary external data.
 

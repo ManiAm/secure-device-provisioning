@@ -1,4 +1,4 @@
-# Vendor & OS Support
+# Vendor and OS Support
 
 ## The Complete Chain of Trust
 
@@ -179,4 +179,4 @@ Supported on a wide range of platforms, introduced at different times:
 
 ---
 
-[← Previous: CertZ](06_certz.md)
+[← Previous: CertZ](06_certz.md) · [Next: Hands-On Lab →](08_hands_on_lab.md)
